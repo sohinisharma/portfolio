@@ -6,11 +6,10 @@
     "duration": "Nov 2024 – Present",
     "type": "Full-time",
     "points": [
-      "Designed, developed, debugged, and modified frontend code for web applications.",
-      "Built responsive and user-friendly UI components using HTML, CSS, JavaScript, React JS, Bootstrap, and Tailwind CSS.",
-      "Contributed to UI design and coding for e-commerce platforms and business websites.",
-      "Worked with Git and GitHub for version control and collaboration.",
-      "Performed API testing using Postman to validate integration workflows."
+      "Design, develop, debug, and maintain production frontend code for B2C and B2B e-commerce platforms and business websites using React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Chakra UI, and Bootstrap.",
+      "Build responsive, reusable React components and integrate RESTful APIs to deliver fast, user-friendly interfaces across devices and browsers.",
+      "Improve page speed and search visibility through lazy loading, code splitting, API caching, and SEO-friendly frontend architecture.",
+      "Validate API integrations and request/response workflows using Postman, and collaborate with backend teams via Git and GitHub."
     ]
   }
 ]

@@ -23,7 +23,7 @@ export default function About({ profile, education }) {
   const initials = profile?.name?.split(' ').map((n) => n[0]).join('') || 'SS';
 
   const stats = [
-    { icon: <FiCode size={18} />, label: 'Experience', value: '1.6+yrs', color: '#6c63ff' },
+    { icon: <FiCode size={18} />, label: 'Experience', value: '2+ yrs', color: '#6c63ff' },
     { icon: <FiBook size={18} />, label: 'Projects', value: '5+', color: '#00d4ff' },
     { icon: <FiAward size={18} />, label: 'Technologies', value: '8+', color: '#ff6b9d' },
   ];

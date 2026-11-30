@@ -3,14 +3,16 @@ import { FiGithub, FiExternalLink } from 'react-icons/fi';
 
 
 const tagColors = {
-  'Python':           { color: '#3776ab', bg: 'rgba(55,118,171,0.12)' },
-  'Machine Learning': { color: '#ff6b9d', bg: 'rgba(255,107,157,0.12)' },
-  'GUI':              { color: '#6c63ff', bg: 'rgba(108,99,255,0.12)' },
-  'Data Science':     { color: '#00d4ff', bg: 'rgba(0,212,255,0.12)' },
   'React JS':         { color: '#61dafb', bg: 'rgba(97,218,251,0.12)' },
-  'JSON-Server':      { color: '#a8ff78', bg: 'rgba(168,255,120,0.10)' },
+  'JavaScript':       { color: '#f7df1e', bg: 'rgba(247,223,30,0.12)' },
+  'HTML5':            { color: '#e34f26', bg: 'rgba(227,79,38,0.12)' },
   'Tailwind CSS':     { color: '#38bdf8', bg: 'rgba(56,189,248,0.12)' },
+  'Chakra UI':        { color: '#319795', bg: 'rgba(49,151,149,0.12)' },
   'REST API':         { color: '#f59e0b', bg: 'rgba(245,158,11,0.12)' },
+  'Salesforce CC':    { color: '#00a1e0', bg: 'rgba(0,161,224,0.12)' },
+  'TanStack Query':   { color: '#ff4154', bg: 'rgba(255,65,84,0.12)' },
+  'Zoho CRM':         { color: '#e42527', bg: 'rgba(228,37,39,0.12)' },
+  'Vite':             { color: '#bd34fe', bg: 'rgba(189,52,254,0.12)' },
 };
 
 const topGradients = [
@@ -75,8 +77,8 @@ export default function Projects({ projects }) {
           >
             Featured Projects
           </Text>
-          <Text color="#718096" fontSize="sm" maxW="500px">
-            Things I've built — from machine learning tools to full-stack web apps
+          <Text color="#718096" fontSize="sm" maxW="560px">
+            B2C and B2B storefronts, affiliate tools, and admin portals delivered at Globolosys Fashion
           </Text>
         </VStack>
 
@@ -122,11 +124,11 @@ export default function Projects({ projects }) {
                   {/* Icon links */}
                   <HStack gap={2}>
                     {[
-                      { href: project.github, icon: <FiGithub size={16} />, title: 'GitHub',
+                      project.github && project.github !== '#' && { href: project.github, icon: <FiGithub size={16} />, title: 'GitHub',
                         border: 'rgba(108,99,255,0.3)', hBorder: '#6c63ff', hBg: 'rgba(108,99,255,0.2)' },
-                      { href: project.live,   icon: <FiExternalLink size={16} />, title: 'Live Demo',
+                      project.live && project.live !== '#' && { href: project.live, icon: <FiExternalLink size={16} />, title: 'Live site',
                         border: 'rgba(0,212,255,0.3)', hBorder: '#00d4ff', hBg: 'rgba(0,212,255,0.2)' },
-                    ].map(({ href, icon, title, border, hBorder, hBg }) => (
+                    ].filter(Boolean).map(({ href, icon, title, border, hBorder, hBg }) => (
                       <Box
                         key={title}
                         as="a"
@@ -165,6 +167,25 @@ export default function Projects({ projects }) {
                   <Text color="#a0aec0" fontSize="sm" lineHeight="1.8">
                     {project.description}
                   </Text>
+                  {project.highlights?.length > 0 && (
+                    <VStack align="start" gap={2} mt={3}>
+                      {project.highlights.map((item) => (
+                        <HStack key={item} align="start" gap={2}>
+                          <Box
+                            mt="7px"
+                            w="6px"
+                            h="6px"
+                            borderRadius="full"
+                            flexShrink={0}
+                            bg="#6c63ff"
+                          />
+                          <Text color="#a0aec0" fontSize="xs" lineHeight="1.7">
+                            {item}
+                          </Text>
+                        </HStack>
+                      ))}
+                    </VStack>
+                  )}
                 </Box>
 
                 {/* Tags */}
@@ -194,48 +215,52 @@ export default function Projects({ projects }) {
                   w="100%"
                   mt="auto"
                 >
-                  <Box
-                    as="a"
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    flex={1}
-                    display="flex"
-                    alignItems="center"
-                    justifyContent="center"
-                    gap="8px"
-                    py="10px"
-                    borderRadius="xl"
-                    fontSize="sm"
-                    fontWeight="600"
-                    color="#a0aec0"
-                    border="1px solid rgba(108,99,255,0.3)"
-                    transition="all 0.2s"
-                    _hover={{ color: 'white', bg: 'rgba(108,99,255,0.15)', borderColor: '#6c63ff' }}
-                  >
-                    <FiGithub size={15} /> GitHub
-                  </Box>
-                  <Box
-                    as="a"
-                    href={project.live}
-                    target="_blank"
-                    rel="noreferrer"
-                    flex={1}
-                    display="flex"
-                    alignItems="center"
-                    justifyContent="center"
-                    gap="8px"
-                    py="10px"
-                    borderRadius="xl"
-                    fontSize="sm"
-                    fontWeight="600"
-                    color="white"
-                    style={{ background: 'linear-gradient(135deg,#6c63ff,#00d4ff)' }}
-                    transition="all 0.2s"
-                    _hover={{ opacity: 0.9, transform: 'translateY(-1px)' }}
-                  >
-                    <FiExternalLink size={15} /> Live Demo
-                  </Box>
+                  {project.github && project.github !== '#' && (
+                    <Box
+                      as="a"
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      flex={1}
+                      display="flex"
+                      alignItems="center"
+                      justifyContent="center"
+                      gap="8px"
+                      py="10px"
+                      borderRadius="xl"
+                      fontSize="sm"
+                      fontWeight="600"
+                      color="#a0aec0"
+                      border="1px solid rgba(108,99,255,0.3)"
+                      transition="all 0.2s"
+                      _hover={{ color: 'white', bg: 'rgba(108,99,255,0.15)', borderColor: '#6c63ff' }}
+                    >
+                      <FiGithub size={15} /> GitHub
+                    </Box>
+                  )}
+                  {project.live && project.live !== '#' && (
+                    <Box
+                      as="a"
+                      href={project.live}
+                      target="_blank"
+                      rel="noreferrer"
+                      flex={1}
+                      display="flex"
+                      alignItems="center"
+                      justifyContent="center"
+                      gap="8px"
+                      py="10px"
+                      borderRadius="xl"
+                      fontSize="sm"
+                      fontWeight="600"
+                      color="white"
+                      style={{ background: 'linear-gradient(135deg,#6c63ff,#00d4ff)' }}
+                      transition="all 0.2s"
+                      _hover={{ opacity: 0.9, transform: 'translateY(-1px)' }}
+                    >
+                      <FiExternalLink size={15} /> Live site
+                    </Box>
+                  )}
                 </HStack>
               </VStack>
             </Box>

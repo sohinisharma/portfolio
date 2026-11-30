@@ -176,7 +176,7 @@ export default function Hero({ profile }) {
             sequence={[
               'Frontend Developer', 2000,
               'React & Next.js Expert', 2000,
-              '1.6+ Years Experience', 2000,
+              '2+ Years Experience', 2000,
               'UI/UX Enthusiast', 2000,
             ]}
             wrapper="span"
