@@ -9,7 +9,13 @@
       "Salesforce Commerce Cloud and REST APIs for catalog, accounts, cart, and checkout",
       "Token-based auth, real-time cart, lazy loading, code splitting, and TanStack Query caching"
     ],
-    "tags": ["React JS", "Chakra UI", "Salesforce CC", "TanStack Query", "REST API"],
+    "tags": [
+      "React JS",
+      "Chakra UI",
+      "Salesforce CC",
+      "TanStack Query",
+      "REST API"
+    ],
     "github": "#",
     "live": "https://sotbella.com",
     "icon": "🛍️"
@@ -73,5 +79,33 @@
     "github": "#",
     "live": "https://utilities.sotbella.com",
     "icon": "💳"
+  },
+  {
+    "id": 6,
+    "title": "HRMS - Human Resource Management System",
+    "description": "A comprehensive full-stack Human Resource Management System built using the MERN stack to streamline HR operations, including employee management, attendance tracking, leave management, payroll processing, recruitment, asset management, and internal communications.",
+    "highlights": [
+      "Role-based dashboards and access control for Super Admin, HR, Manager, and Employee",
+      "Employee lifecycle management, profiles, document management, and department assignments",
+      "Geolocation-based attendance punch-in/out with reverse geocoding and location tracking",
+      "Automated leave requests, approval workflows, and leave balance management",
+      "Payroll processing, salary calculations, payslip generation, and payment tracking",
+      "Recruitment management, job postings, candidate tracking, and company asset management",
+      "Real-time notifications, announcements, and automated email integration using Nodemailer",
+      "Cloudinary file management, Multer uploads, pagination, and React Query caching"
+    ],
+    "tags": [
+      "React JS",
+      "Node JS",
+      "Express JS",
+      "MongoDB",
+      "Tailwind CSS",
+      "React Query",
+      "JWT Authentication",
+      "REST API"
+    ],
+    "github": "#",
+    "live": "https://hrmsfrontend-world.vercel.app",
+    "icon": "👥"
   }
 ]
