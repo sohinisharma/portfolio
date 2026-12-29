@@ -81,31 +81,26 @@
     "icon": "💳"
   },
   {
-    "id": 6,
-    "title": "HRMS - Human Resource Management System",
-    "description": "A comprehensive full-stack Human Resource Management System built using the MERN stack to streamline HR operations, including employee management, attendance tracking, leave management, payroll processing, recruitment, asset management, and internal communications.",
-    "highlights": [
-      "Role-based dashboards and access control for Super Admin, HR, Manager, and Employee",
-      "Employee lifecycle management, profiles, document management, and department assignments",
-      "Geolocation-based attendance punch-in/out with reverse geocoding and location tracking",
-      "Automated leave requests, approval workflows, and leave balance management",
-      "Payroll processing, salary calculations, payslip generation, and payment tracking",
-      "Recruitment management, job postings, candidate tracking, and company asset management",
-      "Real-time notifications, announcements, and automated email integration using Nodemailer",
-      "Cloudinary file management, Multer uploads, pagination, and React Query caching"
-    ],
-    "tags": [
-      "React JS",
-      "Node JS",
-      "Express JS",
-      "MongoDB",
-      "Tailwind CSS",
-      "React Query",
-      "JWT Authentication",
-      "REST API"
-    ],
-    "github": "#",
-    "live": "https://hrmsfrontend-world.vercel.app",
-    "icon": "👥"
-  }
+  "id": 6,
+  "title": "HRMS - Human Resource Management System",
+  "description": "Full-stack MERN application for managing employees, attendance, leaves, payroll, and HR operations with role-based access and automated notifications.",
+  "highlights": [
+    "Role-based dashboards and access control for Super Admin, HR, Manager, and Employee",
+    "Employee management, geolocation-based attendance, and automated leave approval workflows",
+    "Payroll processing, payslip generation, recruitment, and company asset management",
+    "JWT authentication, REST APIs, email notifications, and Cloudinary file management"
+  ],
+  "tags": [
+    "React JS",
+    "Node JS",
+    "Express JS",
+    "MongoDB",
+    "Tailwind CSS",
+    "React Query",
+    "REST API"
+  ],
+  "github": "#",
+  "live": "https://hrmsfrontend-world.vercel.app",
+  "icon": "👥"
+}
 ]
